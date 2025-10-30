@@ -1,23 +1,12 @@
-const toggleButton = document.getElementById('toggle-btn')
-const sidebar = document.getElementById('sidebar')
 
+let btn = document.querySelector("#btn")
+let sidebar = document.querySelector(".sidebar")
+let searchBtn = document.querySelector(".fi-rr-search")
 
-function toggleSidebar() {
-    sidebar.classList.toggle('close')
-    toggleButton.classList.toggle('rotate')
-
-    Array.from(sidebar.getElementsByClassName('show')).forEach(ul =>{
-        ul.classList.remove('show')
-        ul.previousElementSibling.classList.remove('rotate')
-    })
+btn.onclick = function () {
+    sidebar.classList.toggle("active")
 }
 
-function toggleSubMenu(button){
-    button.nextElementSibling.classList.toggle('show')
-    button.classList.toggle('rotate')
-
-    if(sidebar.classList.contains('close')) {
-        sidebar.classList.toggle('close')
-        toggleButton.classList.toggle('rotate')
-    }
+searchBtn.onclick = function () {
+    sidebar.classList.toggle("active")
 }

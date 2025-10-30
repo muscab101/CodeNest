@@ -3,102 +3,117 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
-    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
-    <link rel="stylesheet" href="style.css">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+     <link rel="stylesheet" href="style.css">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
 </head>
 <body>
-    <nav id="sidebar">
-        <ul >
-            <li>
-                <span class="logo">CodeNest</span>
-                <button onclick=toggleSidebar() id="toggle-btn">
-                    <i class="fi fi-rr-angle-double-small-left"></i>
-                </button>
-            </li>
-            <li class="active"><a href="index.html">
-                <i class="fi fi-rr-house-chimney"></i>
-                <span>Dashboard</span>
-            </a></li>
-            <li><a href="dhashboard.html">
-                <i class="fi fi-rr-apps"></i>
-                <span>Courses</span>
-            </a></li>
-            <li>
-            <button onclick=toggleSubMenu(this) class="dropdown-btn">
-                <i class="fi fi-rr-document"></i>
-                <span>Lesions</span>
-                <i class="fi fi-rr-angle-small-down"></i>
-            </button>
-            <ul class="sub-menu">
-                <div>
-                    <li><a href="#">Beginner</a></li>
-                <li><a href="#">Advice</a></li>
-                <li><a href="#">Hight</a></li>
-                </div>
-                
-            </ul>
-            </li>
-
-            <li>
-            <button onclick=toggleSubMenu(this) class="dropdown-btn">
-                <i class="fi fi-rr-task-checklist"></i>
-                <span>Assignment</span>
-                <i class="fi fi-rr-angle-small-down"></i>
-            </button>
-            <ul class="sub-menu">
-                <div>
-                    <li><a href="#">Work</a></li>
-                <li><a href="#">Private</a></li>
-                <li><a href="#">Coding</a></li>
-                <li><a href="#">Gardening</a></li>
-                <li><a href="#">School</a></li>
-                </div>
-                
-            </ul>
-            </li>
-
-            <li><a href="calendar.html">
-                <i class="fi fi-rr-calendar-clock"></i>
-                <span>Certification</span>
-            </a></li>
-            <li><a href="profile.html">
-                <img class="w-[30px] h-[30px]" src="imgs/man-character-avatar-portrait-vector-illustration_1322206-67221-removebg-preview.png" alt="">
-                <!-- <i class="fi fi-rr-user"></i> -->
-                <span>Profile</span>
-            </a></li>
-        </ul>
-
-        <!-- <div class=" text-center  w-[90%] h-[30vh] bg-[#11121a] shadow-sm shadow-gray-800 rounded-md ">
-            <div class=" my-[20px]">
-            <i style="font-size: 30px; color: #C76E00;" class="fi fi-rr-lock"></i>
-            <p class=" text-[13px] text-center">Unlock Premium <br> Resources & Features</p>
-            <button class=" text-[13px] bg-[#C76E00] w-[110px] h-[30px] rounded">Upgrade</button>
-         </div>
-        </div> -->
-    </nav>
-    <main>
-        <header class=" lg:flex justify-between items-center">
-            <div class=" flex gap-6">
-                <a class=" lg:text-[15px] text-[1rem] lg:text-start text-center font-medium" href="">Blog</a>
-                <a class=" lg:text-[15px] text-[1rem] lg:text-start text-center font-medium" href="">Contest</a>
-                <a class=" lg:text-[15px] text-[1rem] lg:text-start text-center font-medium" href="">Courses</a>
+    <div class="sidebar">
+        <div class="logo_content">
+            <div class="logo">
+                <div class="logo_name">CodeNest</div>
             </div>
 
-            <div class=" flex items-center">
-                <div class=" relative">
-                <input id="search" class="rounded" type="text" placeholder="Search...">
-                <i id="src-2" class="fi fi-rr-search"></i>
-                </div>
-            
-             <div class="">
-                <button class="bg-[#C76E00] lg:w-[100px] lg:h-[40px] w-[70px] h-[40px] rounded">Sing In</button>
-             </div>
-             </div>
+            <i class="fi fi-rr-angle-double-small-left" id="btn"></i>
 
-        </header>
-    </main>
+        </div>
+        <ul class="nav_list">
+            <li>
+            
+                    <i class="fi fi-rr-search"></i>
+                    <input type="text" placeholder="Search...">
+            
+                <span class="tooltip">Search</span>
+            </li>
+
+            <li>
+                <a href="" >
+                    <i class="fi fi-rr-apps"></i>
+                    <span class="links_name">Dashboard</span>
+                </a>
+                <span class="tooltip">Dashboard</span>
+            </li>
+
+
+            <li>
+                <a href="">
+                    <i class="fi fi-rr-user"></i>
+                    <span class="links_name">User</span>
+                </a>
+                <span class="tooltip">User</span>
+            </li>
+            
+
+            <li>
+                <a href="">
+                    <i class="fi fi-rr-comments"></i>
+                    <span class="links_name">Massages</span>
+                </a>
+                <span class="tooltip">Massages</span>
+            </li>
+
+
+            <li>
+                <a href="">
+                    <i class="fi fi-rr-chart-pie"></i>
+                    <span class="links_name">Analytics</span>
+                </a>
+                <span class="tooltip">Analytics</span>
+            </li>
+
+            <li>
+                <a href="">
+                    <i class="fi fi-rr-folder"></i>
+                    <span class="links_name">File Manager</span>
+                </a>
+                <span class="tooltip">Files</span>
+            </li>
+
+            <li>
+                <a href="">
+                    <i class="fi fi-rr-shopping-cart"></i>
+                    <span class="links_name">Upgrade</span>
+                </a>
+                <span class="tooltip">Upgrade</span>
+            </li>
+
+            <li>
+                <a href="">
+                    <i class="fi fi-rr-heart"></i>
+                    <span class="links_name">Saved</span>
+                </a>
+                <span class="tooltip">Saved</span>
+            </li>
+
+            <li>
+                <a href="">
+                    <i class="fi fi-rr-settings"></i>
+                    <span class="links_name">Setting</span>
+                </a>
+                <span class="tooltip">Setting</span>
+            </li>
+        </ul>
+        <div class="profile_content">
+            <div class="profile">
+                <div class="profile_detail">
+                    <img src="imgs/man-character-avatar-portrait-vector-illustration_1322206-67221-removebg-preview.png" alt="">
+                     <div class="name_jop">
+                        <div class="name">Musab Hussein</div>
+                        <div class="job">Student</div>
+                     </div>
+                </div>
+                <i class="fi fi-rr-exit" id="log_out"></i>
+            </div>
+        </div>
+    </div>
+
+    
+
+
+    <div class="home_content">
+        <div class="text">Home Page</div>
+    </div>
     <script src="app.js"></script>
 </body>
 </html>
